@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="6" total="10" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-01-20T12:26:57 IST" name="Surefire suite" finished-at="2026-01-20T12:27:57 IST" duration-ms="59907">
+    <groups>
+    </groups>
+    <test started-at="2026-01-20T12:26:57 IST" name="Surefire test" finished-at="2026-01-20T12:27:57 IST" duration-ms="59907">
+      <class name="Organistion.TC00Organisation3Test">
+        <test-method is-config="true" signature="beforeClassConfig()[pri:0, instance:Organistion.TC00Organisation3Test@ca263c2]" started-at="2026-01-20T12:27:13 IST" name="beforeClassConfig" finished-at="2026-01-20T12:27:15 IST" duration-ms="1933" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeClassConfig -->
+        <test-method is-config="true" signature="beforeMethodConfi()[pri:0, instance:Organistion.TC00Organisation3Test@ca263c2]" started-at="2026-01-20T12:27:15 IST" name="beforeMethodConfi" finished-at="2026-01-20T12:27:17 IST" duration-ms="1916" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethodConfi -->
+        <test-method signature="ToselectTheOrgan()[pri:0, instance:Organistion.TC00Organisation3Test@ca263c2]" started-at="2026-01-20T12:27:17 IST" name="ToselectTheOrgan" finished-at="2026-01-20T12:27:24 IST" duration-ms="7308" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ToselectTheOrgan -->
+        <test-method is-config="true" signature="afterMethodConfi()[pri:0, instance:Organistion.TC00Organisation3Test@ca263c2]" started-at="2026-01-20T12:27:24 IST" name="afterMethodConfi" finished-at="2026-01-20T12:27:25 IST" duration-ms="1071" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethodConfi -->
+        <test-method is-config="true" signature="afterClassCofi()[pri:0, instance:Organistion.TC00Organisation3Test@ca263c2]" started-at="2026-01-20T12:27:25 IST" name="afterClassCofi" finished-at="2026-01-20T12:27:26 IST" duration-ms="174" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterClassCofi -->
+      </class> <!-- Organistion.TC00Organisation3Test -->
+      <class name="Contacts.TC00Contact01Test">
+        <test-method is-config="true" signature="beforeSuite()[pri:0, instance:Contacts.TC00Contact01Test@568bf312]" started-at="2026-01-20T12:26:57 IST" name="beforeSuite" finished-at="2026-01-20T12:26:57 IST" duration-ms="10" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeSuite -->
+        <test-method is-config="true" signature="beforeClassConfig()[pri:0, instance:Contacts.TC00Contact01Test@568bf312]" started-at="2026-01-20T12:26:57 IST" name="beforeClassConfig" finished-at="2026-01-20T12:27:00 IST" duration-ms="2860" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeClassConfig -->
+        <test-method is-config="true" signature="beforeMethodConfi()[pri:0, instance:Contacts.TC00Contact01Test@568bf312]" started-at="2026-01-20T12:27:00 IST" name="beforeMethodConfi" finished-at="2026-01-20T12:27:00 IST" duration-ms="290" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethodConfi -->
+        <test-method signature="CreateContact()[pri:0, instance:Contacts.TC00Contact01Test@568bf312]" started-at="2026-01-20T12:27:00 IST" name="CreateContact" finished-at="2026-01-20T12:27:12 IST" duration-ms="11651" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- CreateContact -->
+        <test-method is-config="true" signature="afterMethodConfi()[pri:0, instance:Contacts.TC00Contact01Test@568bf312]" started-at="2026-01-20T12:27:12 IST" name="afterMethodConfi" finished-at="2026-01-20T12:27:13 IST" duration-ms="1098" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethodConfi -->
+        <test-method is-config="true" signature="afterClassCofi()[pri:0, instance:Contacts.TC00Contact01Test@568bf312]" started-at="2026-01-20T12:27:13 IST" name="afterClassCofi" finished-at="2026-01-20T12:27:13 IST" duration-ms="229" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterClassCofi -->
+        <test-method is-config="true" signature="afterSuite()[pri:0, instance:Contacts.TC00Contact01Test@568bf312]" started-at="2026-01-20T12:27:57 IST" name="afterSuite" finished-at="2026-01-20T12:27:57 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterSuite -->
+      </class> <!-- Contacts.TC00Contact01Test -->
+      <class name="Organistion.TC00Organisation4Test">
+        <test-method is-config="true" signature="beforeClassConfig()[pri:0, instance:Organistion.TC00Organisation4Test@589b3632]" started-at="2026-01-20T12:27:26 IST" name="beforeClassConfig" finished-at="2026-01-20T12:27:28 IST" duration-ms="1986" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeClassConfig -->
+        <test-method is-config="true" signature="beforeMethodConfi()[pri:0, instance:Organistion.TC00Organisation4Test@589b3632]" started-at="2026-01-20T12:27:28 IST" name="beforeMethodConfi" finished-at="2026-01-20T12:27:28 IST" duration-ms="220" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethodConfi -->
+        <test-method signature="organisation4()[pri:0, instance:Organistion.TC00Organisation4Test@589b3632]" started-at="2026-01-20T12:27:28 IST" name="organisation4" finished-at="2026-01-20T12:27:40 IST" duration-ms="11654" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- organisation4 -->
+        <test-method is-config="true" signature="afterMethodConfi()[pri:0, instance:Organistion.TC00Organisation4Test@589b3632]" started-at="2026-01-20T12:27:40 IST" name="afterMethodConfi" finished-at="2026-01-20T12:27:41 IST" duration-ms="1073" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethodConfi -->
+        <test-method is-config="true" signature="afterClassCofi()[pri:0, instance:Organistion.TC00Organisation4Test@589b3632]" started-at="2026-01-20T12:27:41 IST" name="afterClassCofi" finished-at="2026-01-20T12:27:41 IST" duration-ms="172" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterClassCofi -->
+      </class> <!-- Organistion.TC00Organisation4Test -->
+      <class name="Organistion.TCOrgnisation02Test">
+        <test-method is-config="true" signature="beforeClassConfig()[pri:0, instance:Organistion.TCOrgnisation02Test@45f45fa1]" started-at="2026-01-20T12:27:41 IST" name="beforeClassConfig" finished-at="2026-01-20T12:27:43 IST" duration-ms="2129" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeClassConfig -->
+        <test-method is-config="true" signature="beforeMethodConfi()[pri:0, instance:Organistion.TCOrgnisation02Test@45f45fa1]" started-at="2026-01-20T12:27:43 IST" name="beforeMethodConfi" finished-at="2026-01-20T12:27:43 IST" duration-ms="238" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethodConfi -->
+        <test-method signature="NavigateOrgnization()[pri:0, instance:Organistion.TCOrgnisation02Test@45f45fa1]" started-at="2026-01-20T12:27:43 IST" name="NavigateOrgnization" finished-at="2026-01-20T12:27:56 IST" duration-ms="12629" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- NavigateOrgnization -->
+        <test-method is-config="true" signature="afterMethodConfi()[pri:0, instance:Organistion.TCOrgnisation02Test@45f45fa1]" started-at="2026-01-20T12:27:56 IST" name="afterMethodConfi" finished-at="2026-01-20T12:27:57 IST" duration-ms="1055" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethodConfi -->
+        <test-method is-config="true" signature="afterClassCofi()[pri:0, instance:Organistion.TCOrgnisation02Test@45f45fa1]" started-at="2026-01-20T12:27:57 IST" name="afterClassCofi" finished-at="2026-01-20T12:27:57 IST" duration-ms="173" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterClassCofi -->
+      </class> <!-- Organistion.TCOrgnisation02Test -->
+    </test> <!-- Surefire test -->
+  </suite> <!-- Surefire suite -->
+</testng-results>

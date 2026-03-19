@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Surefire suite]" verbose="0">
+  <test thread-count="5" name="Surefire test(failed)" verbose="0">
+    <classes>
+      <class name="Contacts.TC00Contact01Test">
+        <methods>
+          <include name="beforeClassConfig"/>
+          <include name="afterClassCofi"/>
+          <include name="afterSuite"/>
+          <include name="CreateContact"/>
+          <include name="beforeMethodConfi"/>
+          <include name="beforeSuite"/>
+          <include name="afterMethodConfi"/>
+        </methods>
+      </class> <!-- Contacts.TC00Contact01Test -->
+      <class name="Organistion.TC00Organisation4Test">
+        <methods>
+          <include name="beforeClassConfig"/>
+          <include name="organisation4"/>
+          <include name="afterClassCofi"/>
+          <include name="afterSuite"/>
+          <include name="beforeMethodConfi"/>
+          <include name="beforeSuite"/>
+          <include name="afterMethodConfi"/>
+        </methods>
+      </class> <!-- Organistion.TC00Organisation4Test -->
+      <class name="Contacts.TC00Contact5Test">
+        <methods>
+          <include name="toContact002"/>
+          <include name="beforeClassConfig"/>
+          <include name="afterClassCofi"/>
+          <include name="afterSuite"/>
+          <include name="beforeMethodConfi"/>
+          <include name="beforeSuite"/>
+          <include name="afterMethodConfi"/>
+        </methods>
+      </class> <!-- Contacts.TC00Contact5Test -->
+    </classes>
+  </test> <!-- Surefire test(failed) -->
+</suite> <!-- Failed suite [Surefire suite] -->
